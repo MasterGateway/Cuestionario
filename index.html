@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cuestionario de Evaluación Docente</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f5f6fa;
+      color: #2f3640;
+    }
+    h1 {
+      text-align: center;
+      color: #273c75;
+    }
+    .section {
+      margin-bottom: 25px;
+      padding: 15px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .section h2 {
+      color: #192a56;
+      margin-bottom: 10px;
+    }
+    .question {
+      margin: 10px 0;
+    }
+    label {
+      margin-right: 20px;
+    }
+    .btn {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 25px;
+      background: #273c75;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .btn:hover {
+      background: #40739e;
+    }
+    #resultado {
+      margin-top: 20px;
+      font-weight: bold;
+      text-align: center;
+      font-size: 18px;
+      color: #e84118;
+    }
+  </style>
+</head>
+<body>
+  <h1>Cuestionario de Evaluación Docente</h1>
+
+  <form id="cuestionario">
+    <!-- PLANIFICACIÓN -->
+    <div class="section">
+      <h2>1. Planificación</h2>
+      <div class="question">
+        1.1 ¿El docente inicia sus clases a la hora programada?<br>
+        <label><input type="radio" name="q1" value="3" required> A</label>
+        <label><input type="radio" name="q1" value="2"> B</label>
+        <label><input type="radio" name="q1" value="1"> C</label>
+      </div>
+      <div class="question">
+        1.2 ¿El tema de la sesión se encuentra de acuerdo con el sílabo?<br>
+        <label><input type="radio" name="q2" value="3" required> A</label>
+        <label><input type="radio" name="q2" value="2"> B</label>
+        <label><input type="radio" name="q2" value="1"> C</label>
+      </div>
+      <div class="question">
+        1.3 ¿El docente indica a los estudiantes los resultados esperados?<br>
+        <label><input type="radio" name="q3" value="3" required> A</label>
+        <label><input type="radio" name="q3" value="2"> B</label>
+        <label><input type="radio" name="q3" value="1"> C</label>
+      </div>
+    </div>
+
+    <!-- AMBIENTE DE APRENDIZAJE -->
+    <div class="section">
+      <h2>2. Ambiente de Aprendizaje</h2>
+      <div class="question">
+        2.1 ¿El docente refleja dominio de los contenidos?<br>
+        <label><input type="radio" name="q4" value="3" required> A</label>
+        <label><input type="radio" name="q4" value="2"> B</label>
+        <label><input type="radio" name="q4" value="1"> C</label>
+      </div>
+      <div class="question">
+        2.2 ¿Hace uso de un ambiente libre de distractores?<br>
+        <label><input type="radio" name="q5" value="3" required> A</label>
+        <label><input type="radio" name="q5" value="2"> B</label>
+        <label><input type="radio" name="q5" value="1"> C</label>
+      </div>
+      <div class="question">
+        2.3 ¿El docente desarrolla la clase con inicio, desarrollo y cierre?<br>
+        <label><input type="radio" name="q6" value="3" required> A</label>
+        <label><input type="radio" name="q6" value="2"> B</label>
+        <label><input type="radio" name="q6" value="1"> C</label>
+      </div>
+      <div class="question">
+        2.4 ¿Utiliza recursos digitales (TICs, PPT, videos, etc.)?<br>
+        <label><input type="radio" name="q7" value="3" required> A</label>
+        <label><input type="radio" name="q7" value="2"> B</label>
+        <label><input type="radio" name="q7" value="1"> C</label>
+      </div>
+    </div>
+
+    <!-- ORIENTACIÓN Y MOTIVACIÓN -->
+    <div class="section">
+      <h2>3. Orientación y Motivación</h2>
+      <div class="question">
+        3.1 ¿El docente se expresa de forma clara y absuelve dudas?<br>
+        <label><input type="radio" name="q8" value="3" required> A</label>
+        <label><input type="radio" name="q8" value="2"> B</label>
+        <label><input type="radio" name="q8" value="1"> C</label>
+      </div>
+      <div class="question">
+        3.2 ¿Motiva y promueve la investigación en los estudiantes?<br>
+        <label><input type="radio" name="q9" value="3" required> A</label>
+        <label><input type="radio" name="q9" value="2"> B</label>
+        <label><input type="radio" name="q9" value="1"> C</label>
+      </div>
+      <div class="question">
+        3.3 ¿En la retroalimentación resalta aspectos positivos y sugiere mejoras?<br>
+        <label><input type="radio" name="q10" value="3" required> A</label>
+        <label><input type="radio" name="q10" value="2"> B</label>
+        <label><input type="radio" name="q10" value="1"> C</label>
+      </div>
+    </div>
+
+    <!-- APRENDIZAJE SIGNIFICATIVO -->
+    <div class="section">
+      <h2>4. Aprendizaje Significativo</h2>
+      <div class="question">
+        4.1 ¿El docente relaciona la clase con situaciones reales y actuales?<br>
+        <label><input type="radio" name="q11" value="3" required> A</label>
+        <label><input type="radio" name="q11" value="2"> B</label>
+        <label><input type="radio" name="q11" value="1"> C</label>
+      </div>
+      <div class="question">
+        4.2 ¿Al finalizar realiza retroalimentación y conclusiones?<br>
+        <label><input type="radio" name="q12" value="3" required> A</label>
+        <label><input type="radio" name="q12" value="2"> B</label>
+        <label><input type="radio" name="q12" value="1"> C</label>
+      </div>
+    </div>
+
+    <!-- PARTICIPACIÓN DEL ESTUDIANTE -->
+    <div class="section">
+      <h2>5. Participación del Estudiante</h2>
+      <div class="question">
+        5.1 ¿Los estudiantes muestran interés y participan?<br>
+        <label><input type="radio" name="q13" value="3" required> A</label>
+        <label><input type="radio" name="q13" value="2"> B</label>
+        <label><input type="radio" name="q13" value="1"> C</label>
+      </div>
+      <div class="question">
+        5.2 ¿El docente motiva la interacción entre estudiantes?<br>
+        <label><input type="radio" name="q14" value="3" required> A</label>
+        <label><input type="radio" name="q14" value="2"> B</label>
+        <label><input type="radio" name="q14" value="1"> C</label>
+      </div>
+    </div>
+
+    <button type="button" class="btn" onclick="calcularResultado()">Calcular Puntaje</button>
+  </form>
+
+  <div id="resultado"></div>
+
+  <script>
+    function calcularResultado() {
+      const form = document.getElementById("cuestionario");
+      const inputs = form.querySelectorAll("input[type=radio]:checked");
+      let total = 0;
+
+      inputs.forEach(input => {
+        total += parseInt(input.value);
+      });
+
+      if (inputs.length < 14) {
+        document.getElementById("resultado").innerHTML = "⚠️ Debes responder todas las preguntas.";
+      } else {
+        document.getElementById("resultado").innerHTML = 
+          "✅ Puntaje total obtenido: " + total + " puntos";
+      }
+    }
+  </script>
+</body>
+</html>
